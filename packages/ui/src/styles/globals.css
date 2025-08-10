@@ -8,74 +8,116 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
+  /* 基础背景和前景色 - 清新天蓝色调，提升可读性 */
+  --background: oklch(0.98 0.008 220);
+  --foreground: oklch(0.12 0.015 220);
+  --card: oklch(0.96 0.012 220);
+  --card-foreground: oklch(0.12 0.015 220);
+  --popover: oklch(0.96 0.012 220);
+  --popover-foreground: oklch(0.12 0.015 220);
+  
+  /* 主色调 - 天蓝色系，对比度更好 */
+  --primary: oklch(0.55 0.15 220);
+  --primary-foreground: oklch(0.98 0.005 220);
+  
+  /* 次要色调 - 淡蓝灰色 */
+  --secondary: oklch(0.92 0.02 220);
+  --secondary-foreground: oklch(0.2 0.08 220);
+  
+  /* 弱化色调 - 更高的对比度 */
+  --muted: oklch(0.94 0.015 220);
+  --muted-foreground: oklch(0.4 0.04 220);
+  
+  /* 强调色 - 明亮的天蓝色 */
+  --accent: oklch(0.65 0.12 200);
+  --accent-foreground: oklch(0.98 0.005 220);
+  
+  /* 语义化颜色 - 保持良好对比度 */
+  --success: oklch(0.6 0.15 140);
+  --success-foreground: oklch(0.98 0.005 140);
+  --warning: oklch(0.7 0.15 65);
+  --warning-foreground: oklch(0.15 0.02 65);
+  --danger: oklch(0.55 0.2 25);
+  --danger-foreground: oklch(0.98 0.005 25);
+  --destructive: oklch(0.55 0.2 25);
+  --destructive-foreground: oklch(0.98 0.005 25);
+  
+  /* 边框和输入框 - 更清晰的边界 */
+  --border: oklch(0.88 0.025 220);
+  --input: oklch(0.88 0.025 220);
+  --ring: oklch(0.55 0.15 220);
+  
+  /* 图表颜色 - 天蓝色系渐变 */
+  --chart-1: oklch(0.6 0.12 200);
+  --chart-2: oklch(0.55 0.15 210);
+  --chart-3: oklch(0.5 0.18 220);
+  --chart-4: oklch(0.65 0.1 230);
+  --chart-5: oklch(0.45 0.2 240);
   --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  --sidebar: oklch(0.95 0.015 220);
+  --sidebar-foreground: oklch(0.15 0.02 220);
+  --sidebar-primary: oklch(0.5 0.15 220);
+  --sidebar-primary-foreground: oklch(0.98 0.005 220);
+  --sidebar-accent: oklch(0.9 0.02 220);
+  --sidebar-accent-foreground: oklch(0.25 0.08 220);
+  --sidebar-border: oklch(0.88 0.025 220);
+  --sidebar-ring: oklch(0.55 0.15 220);
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.145 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.269 0 0);
-  --sidebar-ring: oklch(0.439 0 0);
+  /* 深色模式基础背景和前景色 - 深蓝色调，提升对比度 */
+  --background: oklch(0.1 0.02 220);
+  --foreground: oklch(0.95 0.008 220);
+  --card: oklch(0.13 0.025 220);
+  --card-foreground: oklch(0.95 0.008 220);
+  --popover: oklch(0.13 0.025 220);
+  --popover-foreground: oklch(0.95 0.008 220);
+  
+  /* 深色模式主色调 - 明亮的天蓝色，确保可读性 */
+  --primary: oklch(0.75 0.12 200);
+  --primary-foreground: oklch(0.1 0.02 220);
+  
+  /* 深色模式次要色调 */
+  --secondary: oklch(0.2 0.03 220);
+  --secondary-foreground: oklch(0.9 0.01 220);
+  
+  /* 深色模式弱化色调 - 提升对比度 */
+  --muted: oklch(0.17 0.025 220);
+  --muted-foreground: oklch(0.7 0.03 220);
+  
+  /* 深色模式强调色 - 亮蓝色 */
+  --accent: oklch(0.7 0.1 190);
+  --accent-foreground: oklch(0.1 0.02 220);
+  
+  /* 深色模式语义化颜色 */
+  --success: oklch(0.7 0.12 140);
+  --success-foreground: oklch(0.1 0.02 140);
+  --warning: oklch(0.8 0.12 65);
+  --warning-foreground: oklch(0.1 0.02 65);
+  --danger: oklch(0.7 0.15 25);
+  --danger-foreground: oklch(0.95 0.008 25);
+  --destructive: oklch(0.7 0.15 25);
+  --destructive-foreground: oklch(0.95 0.008 25);
+  
+  /* 深色模式边框和输入框 - 更清晰的边界 */
+  --border: oklch(0.22 0.03 220);
+  --input: oklch(0.22 0.03 220);
+  --ring: oklch(0.75 0.12 200);
+  
+  /* 深色模式图表颜色 - 天蓝色系 */
+  --chart-1: oklch(0.7 0.1 200);
+  --chart-2: oklch(0.65 0.12 210);
+  --chart-3: oklch(0.6 0.15 220);
+  --chart-4: oklch(0.75 0.08 230);
+  --chart-5: oklch(0.55 0.18 240);
+  --sidebar: oklch(0.12 0.025 220);
+  --sidebar-foreground: oklch(0.92 0.01 220);
+  --sidebar-primary: oklch(0.7 0.12 200);
+  --sidebar-primary-foreground: oklch(0.1 0.02 220);
+  --sidebar-accent: oklch(0.2 0.03 220);
+  --sidebar-accent-foreground: oklch(0.85 0.015 220);
+  --sidebar-border: oklch(0.22 0.03 220);
+  --sidebar-ring: oklch(0.75 0.12 200);
 }
 
 @theme inline {
@@ -123,5 +165,54 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .animation-delay-500 {
+    animation-delay: 500ms;
+  }
+  .animation-delay-1000 {
+    animation-delay: 1000ms;
+  }
+  .bg-grid-slate-200\/50 {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32' fill='none' stroke='rgb(226 232 240 / 0.5)'%3e%3cpath d='M0 .5H31.5V32'/%3e%3c/svg%3e");
+  }
+  .dark .bg-grid-slate-800\/50 {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32' fill='none' stroke='rgb(30 41 59 / 0.5)'%3e%3cpath d='M0 .5H31.5V32'/%3e%3c/svg%3e");
+  }
+  
+  /* 增强选项卡的可点击性 */
+  .enhanced-tabs [data-state="inactive"] {
+    @apply relative bg-gradient-to-r from-sky-50 to-blue-50 dark:from-sky-950/50 dark:to-blue-950/50;
+    @apply border border-sky-200/60 dark:border-sky-700/40;
+    @apply hover:from-sky-100 hover:to-blue-100 dark:hover:from-sky-900/60 dark:hover:to-blue-900/60;
+    @apply hover:border-sky-300/80 dark:hover:border-sky-600/60;
+    @apply hover:shadow-sm hover:shadow-sky-500/20;
+    @apply cursor-pointer transition-all duration-200;
+    @apply hover:scale-[1.02] hover:-translate-y-0.5;
+  }
+  
+  .enhanced-tabs [data-state="active"] {
+    @apply relative bg-gradient-to-r from-sky-500 to-blue-600;
+    @apply border border-sky-600/80;
+    @apply text-white shadow-lg shadow-sky-500/30;
+    @apply scale-[1.02] -translate-y-0.5;
+  }
+  
+  .enhanced-tabs [data-state="active"]::before {
+    content: '';
+    @apply absolute inset-0 rounded-md;
+    @apply bg-gradient-to-r from-white/20 to-white/10;
+    @apply pointer-events-none;
+  }
+  
+  /* 添加点击反馈效果 */
+  .enhanced-tabs [data-state="inactive"]:active {
+    @apply scale-[0.98] translate-y-0;
+  }
+  
+  .enhanced-tabs [data-state="active"]:active {
+    @apply scale-[1.00] -translate-y-0.5;
   }
 }
